@@ -48,17 +48,50 @@ Game tersedia dalam format APK untuk perangkat Virtual Reality berbasis Android 
 4. Instal file APK menggunakan alat instalasi yang sesuai dengan perangkat VR.
 5. Buka aplikasi melalui perangkat VR dan mulai permainan.
 
-## Cara Membuka Project di Unity
+## 💻 Cara Membuka Project di Unity
+
+### 1. Persiapan Project
 
 1. Download atau clone repository ini.
 2. Ekstrak file ZIP apabila menggunakan metode Download ZIP.
 3. Buka Unity Hub.
 4. Pilih Add Project From Disk.
 5. Pilih folder project K3-Laboratorium-Safety.
-6. Gunakan versi Unity yang tercantum dalam ProjectSettings/ProjectVersion.txt.
-7. Tunggu hingga proses import aset dan package selesai.
-8. Buka scene utama game.
-9. Jalankan game menggunakan konfigurasi VR yang sesuai atau lakukan Build And Run ke perangkat VR.
+6. Gunakan Unity versi 6000.5.10f1 (Unity 6.5).
+7. Tunggu hingga seluruh proses import aset dan package selesai.
+
+### 2. Membuka Scene Utama
+
+Setelah project berhasil dibuka, Unity mungkin menampilkan scene kosong secara default.
+
+Buka scene utama game melalui panel Project dengan lokasi berikut:
+
+`Assets/3D Laboratory Environment with Apparatus/Scenes/Laboratory Scene.unity`
+
+Klik dua kali pada file Laboratory Scene.unity untuk membuka lingkungan simulasi laboratorium.
+
+### 3. Menjalankan Game Tanpa Headset VR
+
+Game dapat diuji langsung melalui Unity Editor menggunakan XR Device Simulator tanpa perangkat headset VR.
+
+1. Buka Laboratory Scene.
+2. Masuk ke panel Hierarchy.
+3. Cari XR Device Simulator menggunakan kolom pencarian.
+4. Pilih GameObject XR Device Simulator.
+5. Aktifkan checkbox GameObject pada panel Inspector.
+6. Klik tombol Play pada Unity Editor.
+7. Gunakan keyboard dan mouse untuk melakukan simulasi interaksi VR.
+
+**Catatan:** XR Device Simulator perlu diaktifkan secara manual agar simulasi tangan dan controller VR dapat digunakan melalui Unity Editor tanpa headset VR.
+
+### 4. Menjalankan Game Menggunakan Headset VR
+
+1. Nonaktifkan XR Device Simulator jika menggunakan controller VR asli.
+2. Gunakan platform Android dan konfigurasi XR yang sesuai dengan perangkat.
+3. Hubungkan perangkat VR yang kompatibel ke komputer.
+4. Lakukan Build And Run melalui Unity.
+
+Sebagai alternatif, pengguna dapat langsung mengunduh dan menginstal file APK yang tersedia pada halaman Releases tanpa melakukan build ulang.
 
 ## 📁 Struktur Project
 
