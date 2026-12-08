@@ -33,7 +33,6 @@ Project ini dikembangkan untuk memenuhi tugas akhir mata kuliah pembuatan game V
 |---|---|---|
 | 1 | Wahyu Warsito Kurniawan | 5125521007 |
 | 2 | Muhammad Febrian Maulana | 5125521025 |
-| 3 | IMtiyaz Rifqy Alamsyah | 5125521020 |
 
 ## 📥 Download Game
 
