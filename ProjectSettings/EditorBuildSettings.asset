@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/3D Laboratory Environment with Appratus/Scenes/Laboratory Scene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  m_configObjects:
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000, guid: de1f5bbb501e84446b093de0ecf3cae0, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 6b82c2fab5e3d504e87699b701f099af, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: ce525a7b4c6edb8439ae425559952f80, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 3ee8adf4e641146c0a5f0e14e7b0b861, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 75e2f6c57efaf47d99383cfdd57b497a, type: 2}
